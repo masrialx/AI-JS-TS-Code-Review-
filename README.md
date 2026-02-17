@@ -42,6 +42,26 @@ Your tasks:
 - Apply the smallest possible fix to make the tests pass.
 - Keep the change minimal and reviewable (no refactors).
 
+## Running the Tests
+
+### Local Development
+
+To run the tests locally:
+
+```bash
+npm install
+npm test
+```
+
+### Docker
+
+To build and run tests with Docker:
+
+```bash
+docker build -t assignment .
+docker run --rm assignment
+```
+
 ## Constraints
 
 - Keep changes minimal and reviewable.
